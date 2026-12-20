@@ -87,10 +87,10 @@ class FilesAndVideo(unittest.TestCase):
 
     def test_unique_and_short_enough(self):
         with tempfile.TemporaryDirectory() as folder:
-            first = dd.unique_path(folder, "m_" + "x" * 400, ".mp3")
+            first = dd.unique_path(folder, "musik_" + "x" * 400, ".mp3")
             self.assertLessEqual(len(first), dd.MAX_PATH_LENGTH)
             open(first, "w").close()
-            second = dd.unique_path(folder, "m_" + "x" * 400, ".mp3")
+            second = dd.unique_path(folder, "musik_" + "x" * 400, ".mp3")
             self.assertTrue(second.endswith(" (2).mp3"))
             self.assertLessEqual(len(second), dd.MAX_PATH_LENGTH)
 

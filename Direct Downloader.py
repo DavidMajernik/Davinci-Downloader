@@ -92,7 +92,7 @@ QUALITY = {
     "mp3": [("320 kbps", 320), ("256 kbps", 256), ("192 kbps", 192), ("128 kbps", 128)],
 }
 # Where a file goes: (key, text in the window, prefix added to the file name).
-DESTINATIONS = [("music", "Music library (file name starts with m_)", "m_"),
+DESTINATIONS = [("music", "Music library (file name starts with musik_)", "musik_"),
                 ("sfx", "Sound effects library (file name starts with sound_)", "sound_"),
                 ("project", "This project only (no prefix)", "")]
 LOGIN_MODES = [("none", "No login (public posts only)"),

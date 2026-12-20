@@ -67,7 +67,7 @@ They are stored in `%APPDATA%\ResolveDirectDownloader\tools`. To uninstall every
 
    | Destination | Saved in | File name |
    |---|---|---|
-   | Music library | Your music folder | `m_Title.mp3` |
+   | Music library | Your music folder | `musik_Title.mp3` |
    | Sound effects library | Your sound effects folder | `sound_Title.mp3` |
    | This project only | A `Downloads` folder next to this project's media | `Title.mp3` |
 
@@ -110,7 +110,7 @@ A cookies file gives access to your account, so treat it like a password. Instag
 | 9 | Playhead on top of a clip | Log: "AFTER THE LAST CLIP"; the old clip is unchanged |
 | 10 | Close all timelines (or use a new project) | Added to the Media Pool only, with a message |
 | 11 | Turn off Wi-Fi, then download | "No internet connection", and Resolve keeps working |
-| 12 | Destination Music, then Sound effects | Files start with `m_` and `sound_`, each in its own folder |
+| 12 | Destination Music, then Sound effects | Files start with `musik_` and `sound_`, each in its own folder |
 
 ## Troubleshooting
 
