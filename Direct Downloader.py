@@ -93,7 +93,7 @@ QUALITY = {
 }
 # Where a file goes: (key, text in the window, prefix added to the file name).
 DESTINATIONS = [("music", "Music library (file name starts with musik_)", "musik_"),
-                ("sfx", "Sound effects library (file name starts with sound_)", "sound_"),
+                ("sfx", "Sound effects library (no prefix)", ""),
                 ("project", "This project only (no prefix)", "")]
 LOGIN_MODES = [("none", "No login (public posts only)"),
                ("browser", "Use cookies from browser"),
